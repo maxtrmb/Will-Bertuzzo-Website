@@ -1,0 +1,104 @@
+<!-- ============================================================
+  WILL&BERTUZZO — E-Mail-Vorlage für EmailJS
+  Diesen kompletten Code im EmailJS-Dashboard unter
+  "Email Templates" → dein Template → Reiter "Design" →
+  "</> Edit Content" (Code Editor) einfügen.
+  Verwendete Variablen: {{name}}, {{email}}, {{thema}}, {{message}}, {{datum}}
+============================================================ -->
+<div style="margin:0;padding:0;background-color:#F3F6EE;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F3F6EE;padding:32px 12px;">
+  <tr>
+    <td align="center">
+      <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:100%;">
+
+        <!-- Kopf: Logo auf Tannengrün -->
+        <tr>
+          <td style="background-color:#16351F;border-radius:22px 22px 0 0;padding:34px 40px 30px 40px;" align="center">
+            <div style="font-family:Georgia,'Times New Roman',serif;font-size:26px;font-weight:bold;letter-spacing:1px;color:#FFFFFF;">
+              WILL<span style="color:#67B33E;">&amp;</span>BERTUZZO
+            </div>
+            <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#9CD474;padding-top:8px;">
+              Garten- &amp; Landschaftsbau · Köln
+            </div>
+          </td>
+        </tr>
+
+        <!-- Grüner Akzentbalken -->
+        <tr>
+          <td style="background-color:#67B33E;height:5px;font-size:0;line-height:0;">&nbsp;</td>
+        </tr>
+
+        <!-- Inhalt -->
+        <tr>
+          <td style="background-color:#FFFFFF;padding:38px 40px;">
+
+            <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;color:#67B33E;padding-bottom:8px;">
+              🌱 Neue Projektanfrage
+            </div>
+            <div style="font-family:Georgia,'Times New Roman',serif;font-size:26px;font-weight:bold;color:#16351F;padding-bottom:26px;">
+              {{name}} möchte über den Garten reden.
+            </div>
+
+            <!-- Datenzeilen -->
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #E3EADC;border-radius:14px;">
+              <tr>
+                <td style="padding:14px 20px;border-bottom:1px solid #E3EADC;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#5A6A5B;width:120px;">Name</td>
+                <td style="padding:14px 20px;border-bottom:1px solid #E3EADC;font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1D2B1F;">{{name}}</td>
+              </tr>
+              <tr>
+                <td style="padding:14px 20px;border-bottom:1px solid #E3EADC;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#5A6A5B;">E-Mail</td>
+                <td style="padding:14px 20px;border-bottom:1px solid #E3EADC;font-family:Arial,Helvetica,sans-serif;font-size:15px;">
+                  <a href="mailto:{{email}}" style="color:#16351F;text-decoration:underline;">{{email}}</a>
+                </td>
+              </tr>
+              <tr>
+                <td style="padding:14px 20px;border-bottom:1px solid #E3EADC;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#5A6A5B;">Thema</td>
+                <td style="padding:14px 20px;border-bottom:1px solid #E3EADC;">
+                  <span style="display:inline-block;background-color:#F3F6EE;border:1px solid #DDE7D4;border-radius:999px;padding:5px 14px;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#16351F;">{{thema}}</span>
+                </td>
+              </tr>
+              <tr>
+                <td style="padding:14px 20px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#5A6A5B;">Eingegangen</td>
+                <td style="padding:14px 20px;font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1D2B1F;">{{datum}}</td>
+              </tr>
+            </table>
+
+            <!-- Nachricht -->
+            <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;color:#5A6A5B;padding:28px 0 10px 0;">
+              Nachricht
+            </div>
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="background-color:#F3F6EE;border-left:4px solid #67B33E;border-radius:0 14px 14px 0;padding:20px 24px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.7;color:#1D2B1F;white-space:pre-line;">{{message}}</td>
+              </tr>
+            </table>
+
+            <!-- Antwort-Button -->
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:30px;">
+              <tr>
+                <td style="background-color:#16351F;border-radius:999px;">
+                  <a href="mailto:{{email}}?subject=Re:%20Deine%20Anfrage%20bei%20Will%26Bertuzzo" style="display:inline-block;padding:14px 30px;font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;color:#FFFFFF;text-decoration:none;">
+                    {{name}} direkt antworten&nbsp;&nbsp;→
+                  </a>
+                </td>
+              </tr>
+            </table>
+
+          </td>
+        </tr>
+
+        <!-- Fuß -->
+        <tr>
+          <td style="background-color:#0E2416;border-radius:0 0 22px 22px;padding:24px 40px;" align="center">
+            <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.7;color:#8FA391;">
+              Diese E-Mail wurde automatisch über das Kontaktformular auf<br>
+              <span style="color:#9CD474;font-weight:bold;">will-bertuzzo.de</span> gesendet.
+            </div>
+          </td>
+        </tr>
+
+      </table>
+    </td>
+  </tr>
+</table>
+</div>

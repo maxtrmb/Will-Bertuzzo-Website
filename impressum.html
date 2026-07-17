@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Impressum — WILL&amp;BERTUZZO</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Sans:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pine:#16351F;
+  --pine-deep:#0E2416;
+  --leaf:#67B33E;
+  --leaf-soft:#9CD474;
+  --paper:#F3F6EE;
+  --white:#FFFFFF;
+  --ink:#1D2B1F;
+  --line:rgba(22,53,31,.14);
+  --radius:22px;
+  --display:"Bricolage Grotesque",sans-serif;
+  --body:"Instrument Sans",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.7}
+::selection{background:var(--leaf);color:var(--pine-deep)}
+h1,h2{font-family:var(--display);line-height:1.08;letter-spacing:-.02em;color:var(--pine)}
+a{color:var(--pine);text-decoration-color:var(--leaf);text-underline-offset:3px}
+a:hover{color:var(--leaf)}
+.wrap{max-width:820px;margin:0 auto;padding:0 24px}
+
+header{
+  position:fixed;top:0;left:0;right:0;z-index:50;padding:14px 0;
+  background:rgba(243,246,238,.85);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line);
+}
+.nav{max-width:1180px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:var(--display);font-weight:800;font-size:22px;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:9px}
+.logo svg{width:30px;height:30px}
+.back{
+  display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+  font-weight:600;font-size:14px;color:var(--pine);
+  padding:10px 20px;border:1px solid var(--line);border-radius:999px;background:var(--white);
+  transition:background .25s,transform .25s;
+}
+.back:hover{background:var(--leaf);color:var(--pine-deep);transform:translateY(-2px)}
+
+main{padding:150px 0 100px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--pine);margin-bottom:18px;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--leaf);border-radius:2px}
+h1{font-size:clamp(38px,6vw,64px);font-weight:800;margin-bottom:40px}
+.panel{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:36px 34px;margin-bottom:22px;
+}
+.panel h2{font-size:22px;margin-bottom:14px;padding-bottom:12px;border-bottom:2px solid var(--leaf);display:inline-block}
+.panel p{margin-bottom:12px;color:#3c4a3d}
+.panel p:last-child{margin-bottom:0}
+.panel strong{color:var(--ink)}
+.hint{
+  font-size:13.5px;color:#5a6a5b;background:rgba(103,179,62,.1);
+  border:1px dashed var(--leaf);border-radius:14px;padding:14px 18px;margin-bottom:28px;
+}
+
+footer{background:var(--pine-deep);color:#8fa391;padding:40px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:#b8c9ba;text-decoration:none}
+footer a:hover{color:var(--leaf-soft)}
+
+a:focus-visible{outline:3px solid var(--leaf);outline-offset:2px;border-radius:6px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="index.html" aria-label="Will&Bertuzzo – Startseite">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M16 28 C16 18 16 12 16 6" stroke="#16351F" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M16 14 C10 14 6 10 6 5 C11 5 16 8 16 14 Z" fill="#67B33E"/>
+        <path d="M16 20 C22 20 26 16 26 11 C21 11 16 14 16 20 Z" fill="#16351F"/>
+      </svg>
+      WILL&amp;BERTUZZO
+    </a>
+    <a class="back" href="index.html">← Zurück zur Website</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="eyebrow">Rechtliches</p>
+    <h1>Impressum</h1>
+
+    <p class="hint">Hinweis: Die mit [&nbsp;] markierten Angaben sind Platzhalter und müssen vor Veröffentlichung durch die echten Unternehmensdaten ersetzt werden.</p>
+
+    <div class="panel">
+      <h2>Angaben gemäß § 5 DDG</h2>
+      <p>
+        <strong>Will&amp;Bertuzzo GbR</strong><br>
+        Garten- &amp; Landschaftsbau<br>
+        [Musterstraße 12]<br>
+        [50823] Köln
+      </p>
+      <p>
+        <strong>Vertreten durch die Gesellschafter:</strong><br>
+        Jonas Will<br>
+        Luca Bertuzzo
+      </p>
+    </div>
+
+    <div class="panel">
+      <h2>Kontakt</h2>
+      <p>
+        Telefon: 0221 / 123 456 78<br>
+        E-Mail: <a href="mailto:hallo@will-bertuzzo.de">hallo@will-bertuzzo.de</a>
+      </p>
+    </div>
+
+    <div class="panel">
+      <h2>Umsatzsteuer-ID</h2>
+      <p>Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:<br>
+      [DE 123 456 789]</p>
+    </div>
+
+    <div class="panel">
+      <h2>Berufshaftpflichtversicherung</h2>
+      <p>
+        [Name und Sitz des Versicherers]<br>
+        Geltungsraum der Versicherung: Deutschland
+      </p>
+    </div>
+
+    <div class="panel">
+      <h2>Redaktionell verantwortlich</h2>
+      <p>
+        Jonas Will &amp; Luca Bertuzzo<br>
+        [Musterstraße 12], [50823] Köln
+      </p>
+    </div>
+
+    <div class="panel">
+      <h2>EU-Streitschlichtung</h2>
+      <p>Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:
+      <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener">https://ec.europa.eu/consumers/odr/</a>.<br>
+      Unsere E-Mail-Adresse finden Sie oben im Impressum.</p>
+    </div>
+
+    <div class="panel">
+      <h2>Verbraucherstreitbeilegung / Universalschlichtungsstelle</h2>
+      <p>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+    </div>
+
+    <div class="panel">
+      <h2>Haftung für Inhalte</h2>
+      <p>Als Diensteanbieter sind wir für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Wir sind jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.</p>
+      <p>Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.</p>
+    </div>
+
+    <div class="panel">
+      <h2>Haftung für Links</h2>
+      <p>Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich.</p>
+      <p>Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.</p>
+    </div>
+
+    <div class="panel">
+      <h2>Urheberrecht</h2>
+      <p>Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers.</p>
+      <p>Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Will&amp;Bertuzzo GbR · Garten- &amp; Landschaftsbau, Köln</span>
+    <span><a href="index.html">Startseite</a> · <a href="datenschutz.html">Datenschutz</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
