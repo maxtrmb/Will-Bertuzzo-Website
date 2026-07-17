@@ -309,6 +309,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 footer a{color:#b8c9ba;text-decoration:none}
 footer a:hover{color:var(--leaf-soft)}
 
+/* ---------- Mobil-Optimierung ---------- */
+@media(hover:none){
+  /* Touch-Geräte: Video-Steuerung immer sichtbar (kein Hover vorhanden) */
+  .video-controls{opacity:1}
+}
+@media(max-width:720px){
+  /* Platz für das Gras reservieren, damit es Text & Buttons nicht überdeckt */
+  .hero{padding:110px 0 110px}
+  .grass{height:80px}
+}
+@media(max-width:480px){
+  .wrap{padding:0 20px}
+  .hero h1{font-size:clamp(34px,11.5vw,46px)}
+  .hero h1 .out{-webkit-text-stroke-width:1.6px}
+  .hero-sub{font-size:15.5px}
+  .card{padding:28px 22px}
+  .founder .body{padding:24px 20px}
+  .stats{gap:12px}
+  .stat{padding:22px 8px}
+  .stat .num{font-size:clamp(24px,7.5vw,34px)}
+  .ba .handle::after{width:44px;height:44px;font-size:17px}
+  footer .wrap{flex-direction:column;align-items:center;text-align:center;gap:12px}
+}
+
 /* ---------- Fokus & Reduced Motion ---------- */
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{
   outline:3px solid var(--leaf);outline-offset:2px;border-radius:6px;
